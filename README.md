@@ -202,7 +202,7 @@ Logged events include:
 
 ## 👨‍💻 Author
 
-**Chinmay Gaikwad**  
+**Suraj Tapase**  
 
 ---
 
